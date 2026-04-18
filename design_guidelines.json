@@ -1,0 +1,109 @@
+{
+  "theme": "dark",
+  "archetype": "Archetype 4 (Swiss & High-Contrast - Dark/Terminal Variant)",
+  "design_philosophy": "Institutional quantitative trading dashboard. Data-dense, hyper-functional, high contrast, zero decorative fluff. Every pixel must serve a purpose. Focus on clarity, immediate recognition of market regimes, and scannability of numbers.",
+  "colors": {
+    "background": "#0A0E1A",
+    "card_background": "#111827",
+    "accent_primary": "#3B82F6",
+    "bull_green": "#10B981",
+    "bear_red": "#EF4444",
+    "warning_amber": "#F59E0B",
+    "text_primary": "#F8FAFC",
+    "text_secondary": "#94A3B8",
+    "text_muted": "#475569",
+    "border_subtle": "#1E293B",
+    "border_focus": "#3B82F6"
+  },
+  "typography": {
+    "heading_font": "IBM Plex Sans",
+    "body_font": "Inter",
+    "mono_font": "JetBrains Mono",
+    "font_weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "bold": 600,
+      "black": 900
+    },
+    "hierarchy": {
+      "h1": "text-2xl font-bold tracking-tight text-[#F8FAFC]",
+      "h2": "text-xl font-semibold tracking-tight text-[#F8FAFC]",
+      "h3": "text-lg font-medium text-[#F8FAFC]",
+      "h4": "text-sm font-medium uppercase tracking-widest text-[#94A3B8]",
+      "body": "text-sm text-[#94A3B8]",
+      "data_large": "text-2xl font-mono font-medium text-[#F8FAFC]",
+      "data_medium": "text-lg font-mono font-medium",
+      "data_small": "text-xs font-mono text-[#94A3B8]"
+    },
+    "rules": [
+      "All tabular data, prices, and percentages MUST use mono_font (JetBrains Mono) for vertical alignment.",
+      "Never use Inter for headings. Use IBM Plex Sans.",
+      "Section headers must be uppercase, tracking-widest (h4 style) for institutional feel."
+    ]
+  },
+  "layout_and_spacing": {
+    "grid_system": "Mode B: 'Control Room' Grid",
+    "container": "w-full min-h-screen bg-[#0A0E1A] overflow-hidden flex flex-col",
+    "gaps": "gap-1 to gap-4 (High density)",
+    "padding": "p-2, p-3, p-4 (Minimal padding to maximize data display)",
+    "borders": "border border-[#1E293B] rounded-none or rounded-sm (max 4px)",
+    "rules": [
+      "Use subgrid or strict col-span configurations for dashboards.",
+      "No jagged bottoms. Use h-full on children.",
+      "Bento grid style but with sharp edges and 1px borders."
+    ]
+  },
+  "components": {
+    "cards": "bg-[#111827] border border-[#1E293B] rounded-sm p-4 shadow-none. Hover state: border-[#475569] transition-colors duration-200.",
+    "buttons": {
+      "primary": "bg-[#3B82F6] hover:bg-blue-600 text-white font-medium rounded-sm px-4 py-2 text-sm transition-all",
+      "secondary": "bg-transparent border border-[#3B82F6] text-[#3B82F6] hover:bg-[#3B82F6]/10 rounded-sm px-4 py-2 text-sm",
+      "danger": "bg-transparent border border-[#EF4444] text-[#EF4444] hover:bg-[#EF4444]/10 rounded-sm px-4 py-2 text-sm"
+    },
+    "tables": "Dense rows. text-sm or text-xs. border-collapse. border-b border-[#1E293B] on rows. Hover: bg-[#1E293B]/50.",
+    "badges": {
+      "bull": "bg-[#10B981]/10 text-[#10B981] border border-[#10B981]/20 rounded-sm px-2 py-0.5 text-xs font-mono",
+      "bear": "bg-[#EF4444]/10 text-[#EF4444] border border-[#EF4444]/20 rounded-sm px-2 py-0.5 text-xs font-mono",
+      "neutral": "bg-[#3B82F6]/10 text-[#3B82F6] border border-[#3B82F6]/20 rounded-sm px-2 py-0.5 text-xs font-mono"
+    },
+    "tabs": "bg-[#0A0E1A] border-b border-[#1E293B]. Active tab: border-b-2 border-[#3B82F6] text-[#F8FAFC]. Inactive tab: text-[#94A3B8] hover:text-[#F8FAFC].",
+    "charts": "Recharts. No grid lines or very faint (#1E293B). Custom tooltips with dark background (#111827) and border (#1E293B). Use JetBrains Mono for axes."
+  },
+  "visual_enhancers": {
+    "shadows": "None. Rely on 1px borders for separation. Flat design.",
+    "gradients": "Forbidden. Use solid colors.",
+    "glassmorphism": "Forbidden. Institutional apps need optical clarity without blur overhead.",
+    "animation": "Micro-interactions only. 150ms ease-in-out on hovers. No bouncy animations."
+  },
+  "accessibility_and_formatting": {
+    "contrast": "Ensure minimum 4.5:1 for text.",
+    "currency_formatting": "Indian formatting system (en-IN). Example: ₹1,50,000. Use Crores (Cr) and Lakhs (L) for large numbers.",
+    "number_colors": "Positive changes MUST be #10B981. Negative changes MUST be #EF4444. Zero/Neutral is #94A3B8."
+  },
+  "testing": {
+    "data_testid_rules": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case format, representing role/action (e.g., 'buy-stock-button', 'nifty-50-price', 'regime-status')."
+  },
+  "media": {
+    "image_urls": {
+      "auth_background": {
+        "url": "https://images.unsplash.com/photo-1643962578277-0e7e2f7b7c63?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwzfHxzdG9jayUyMG1hcmtldCUyMGNoYXJ0JTIwYWJzdHJhY3QlMjBkYXJrfGVufDB8fHx8MTc3NjQ2MTA0Mnww&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract dark stock chart for login screen background or empty states"
+      },
+      "empty_state_chart": {
+         "url": "https://images.pexels.com/photos/6203470/pexels-photo-6203470.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+         "description": "Neon blue line chart abstract for empty data views or placeholders"
+      }
+    }
+  },
+  "instructions_to_main_agent": [
+    "Build a standard React + Tailwind + Shadcn UI application using the provided stack. Translate the single page 'Streamlit' requirement into a dense, single-page React Dashboard App.",
+    "Enforce strict 'Control Room' grid layout. Use minimal padding to maximize data density.",
+    "Install and use 'lucide-react' for icons. Use 'recharts' for data visualization.",
+    "Install specific fonts for quantitative accuracy: '@fontsource/ibm-plex-sans' and '@fontsource/jetbrains-mono'. Use JetBrains Mono for ALL numbers and tables.",
+    "Implement 7 sections (Command Center, Stock Deep Dive, Strategy Lab, Backtest Suite, Risk Manager, Sentiment Hub, Intraday Monitor) using a dense sidebar or top tab navigation.",
+    "MOCK integrations where real APIs (Fyers, Screener, FinBERT) are unavailable, but ensure UI states reflect institutional complexity (e.g., loading states, data dense tables, regime badges).",
+    "Do NOT use rounded-xl or rounded-lg. Use rounded-none or rounded-sm. No shadows. Flat UI only.",
+    "Add data-testid attributes to all key metric cards, table rows, and interactive buttons."
+  ]
+}

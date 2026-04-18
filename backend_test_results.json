@@ -1,0 +1,144 @@
+{
+  "timestamp": "2026-04-17T21:59:16.679672",
+  "total_tests": 27,
+  "passed_tests": 27,
+  "failed_tests": [],
+  "success_rate": 100.0,
+  "results": {
+    "Health Check": {
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-17T21:59:15.366839"
+    },
+    "Health Status Validation": {
+      "success": true,
+      "details": "",
+      "timestamp": "2026-04-17T21:59:15.367433"
+    },
+    "Market Regime": {
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-17T21:59:15.466995"
+    },
+    "Market Regime Data Validation": {
+      "success": true,
+      "details": "",
+      "timestamp": "2026-04-17T21:59:15.467622"
+    },
+    "Top Signals": {
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-17T21:59:15.569187"
+    },
+    "Top Signals Confidence Validation": {
+      "success": true,
+      "details": "Min confidence: 82.0%",
+      "timestamp": "2026-04-17T21:59:15.569802"
+    },
+    "Top Signals Data Validation": {
+      "success": true,
+      "details": "Returned 10 signals",
+      "timestamp": "2026-04-17T21:59:15.569811"
+    },
+    "Strategies List": {
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-17T21:59:15.683670"
+    },
+    "Strategies Data Validation": {
+      "success": true,
+      "details": "Found 13 strategies",
+      "timestamp": "2026-04-17T21:59:15.684338"
+    },
+    "High Win Rate Strategies": {
+      "success": true,
+      "details": "3 strategies with 80%+ win rate",
+      "timestamp": "2026-04-17T21:59:15.684349"
+    },
+    "Backtest Execution": {
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-17T21:59:15.795164"
+    },
+    "Backtest Win Rate Validation": {
+      "success": true,
+      "details": "Win rate: 86.21%",
+      "timestamp": "2026-04-17T21:59:15.795766"
+    },
+    "Backtest Data Validation": {
+      "success": true,
+      "details": "",
+      "timestamp": "2026-04-17T21:59:15.795772"
+    },
+    "Sector Heatmap": {
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-17T21:59:15.910441"
+    },
+    "Sector Heatmap Data Validation": {
+      "success": true,
+      "details": "Found 8 sectors",
+      "timestamp": "2026-04-17T21:59:15.911207"
+    },
+    "FII/DII Flows": {
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-17T21:59:16.035325"
+    },
+    "FII/DII Flows Data Validation": {
+      "success": true,
+      "details": "Found 30 flow records",
+      "timestamp": "2026-04-17T21:59:16.035963"
+    },
+    "Intraday Signals": {
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-17T21:59:16.145709"
+    },
+    "Intraday Signals Data Validation": {
+      "success": true,
+      "details": "Found 4 intraday signals",
+      "timestamp": "2026-04-17T21:59:16.146363"
+    },
+    "Sentiment News": {
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-17T21:59:16.259993"
+    },
+    "Sentiment News Data Validation": {
+      "success": true,
+      "details": "Found 4 news items",
+      "timestamp": "2026-04-17T21:59:16.260604"
+    },
+    "Stock Data": {
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-17T21:59:16.420995"
+    },
+    "Stock Data Validation": {
+      "success": true,
+      "details": "",
+      "timestamp": "2026-04-17T21:59:16.421596"
+    },
+    "Announcements": {
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-17T21:59:16.522222"
+    },
+    "Announcements Validation": {
+      "success": true,
+      "details": "",
+      "timestamp": "2026-04-17T21:59:16.522955"
+    },
+    "VIX History": {
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-17T21:59:16.678809"
+    },
+    "VIX History Validation": {
+      "success": true,
+      "details": "",
+      "timestamp": "2026-04-17T21:59:16.679491"
+    }
+  }
+}
